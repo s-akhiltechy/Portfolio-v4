@@ -1,0 +1,48 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 70px;
+}
+
+.nav-links-header{
+    margin:0px 15px;
+    text-decoration:none;
+    color:black;
+    font-size:16px;
+    font-family: "Google Sans", serif;
+    font-weight: 400;
+    font-style: italic;
+
+    transition:0.3 ease-in-out;
+}
+
+.logo{
+    font-size:35px;
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.nav-links-contact{
+    text-decoration:none;
+    background-color:black;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+
+    font-family: "Google Sans", serif;
+    font-weight: 400;
+    font-style: italic;
+
+    transition:0.3 ease-in-out; 
+}
+
+.nav-links-header:hover{
+    text-decoration:underline;
+}
+
+.nav-links-contact:hover{
+    transform:scale(1.02)
+}
