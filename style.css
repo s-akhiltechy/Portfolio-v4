@@ -2,7 +2,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 40px;
+    padding: 0 50px;
     height: 70px;
 }
 
@@ -18,11 +18,15 @@
     transition:0.3 ease-in-out;
 }
 
-.logo{
+.logo a{
+    text-decoration:none;
+    color:black;
     font-size:35px;
     font-family: "Instrument Serif", serif;
     font-weight: 400;
     font-style: italic;
+
+    transition: all 0.4s ease;
 }
 
 .nav-links-contact{
@@ -35,14 +39,60 @@
     font-family: "Google Sans", serif;
     font-weight: 400;
     font-style: italic;
-
-    transition:0.3 ease-in-out; 
+    display: inline-block;
+    transition: all 0.4s ease;
 }
 
 .nav-links-header:hover{
     text-decoration:underline;
+    text-underline-offset: 5px;
 }
 
-.nav-links-contact:hover{
-    transform:scale(1.02)
+.nav-links-contact:hover {
+    transform: scale(1.08);
+}
+
+.logo:hover{
+    transform: scale(1.08);
+    transition:0.3s ease;
+}
+
+
+.intro h1{
+    display:flex;
+    justify-content:center;
+    font-size:140px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 4px;
+    gap:50px;
+
+    margin-bottom:0px;
+}
+
+.akhil{
+    color: transparent;
+    -webkit-text-stroke: 3px black;
+}
+
+.intro-container{
+    display:flex;
+    align-content: center;
+    justify-content:space-around;
+}
+
+.intro-profile{
+    width:40%;
+}
+
+.icon-cont img{
+    width:10%;
+}
+
+.icon-cont{
+    display: flex;
+    flex-direction: column;
+    align-content:center;
+    justify-content: space-around;
 }
