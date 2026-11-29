@@ -66,14 +66,21 @@
     font-weight: 700;
     font-style: normal;
     letter-spacing: 4px;
-    gap:50px;
+    gap:100px;
 
     margin-bottom:0px;
+
+    position: relative;
+    z-index: 2;
 }
 
 .akhil{
     color: transparent;
-    -webkit-text-stroke: 3px black;
+    -webkit-text-stroke: 1px black;
+}
+
+.intro {
+    padding: 20px 40px 0;
 }
 
 .intro-container{
@@ -82,17 +89,55 @@
     justify-content:space-around;
 }
 
+.intro-container > div:first-child,
+.intro-profile,
+.icon-cont {
+    width: 33.33%;
+}
+
 .intro-profile{
-    width:40%;
+    position: relative;
+    z-index: 1;
+    width: 45%;
+    height: auto;
+    padding: 0;
+    margin-top: -200px;
+    object-fit: contain;
 }
 
 .icon-cont img{
-    width:10%;
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
 }
 
 .icon-cont{
     display: flex;
     flex-direction: column;
-    align-content:center;
-    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 33.33%;
+}
+
+.intro-sub{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 33.33%;
+}
+
+.intro-sub h3{
+    font-family: "Google Sans", serif;
+    font-weight: 400;
+    font-size:35px;
+}
+
+.intro-sub p{
+    font-family: "Google Sans";
+    font-style:italic;
+    font-weight:0;
+    font-size:20px;
+    color:rgb(100, 100, 100);
+    letter-spacing:0.5px;
 }
