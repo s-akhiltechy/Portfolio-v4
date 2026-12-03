@@ -1,3 +1,5 @@
+
+
 .header{
     display: flex;
     align-items: center;
@@ -98,7 +100,7 @@
 .intro-profile{
     position: relative;
     z-index: 1;
-    width: 45%;
+    width: 48%;
     height: auto;
     padding: 0;
     margin-top: -200px;
@@ -120,6 +122,10 @@
     width: 33.33%;
 }
 
+.icon-cont a{
+    cursor: pointer;
+}
+
 .intro-sub{
     display: flex;
     flex-direction: column;
@@ -137,7 +143,80 @@
     font-family: "Google Sans";
     font-style:italic;
     font-weight:0;
-    font-size:20px;
+    font-size:18px;
     color:rgb(100, 100, 100);
     letter-spacing:0.5px;
+}
+
+.about-section{
+    height:100vh;
+
+    background-color:rgb(240, 240, 240);
+    width: 100%;
+}
+
+.about-section h2{
+    margin-top:0px;
+    padding-top:40px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.about-container{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+
+    padding-top:100px;
+}
+
+.about-container img{
+    width:30%;
+
+    border-radius:100%;
+}
+
+.about-container p{
+    max-width:600px;
+
+    font-size:20px;
+    font-family:"Google Sans", serif;
+
+    gap:10px;
+
+    word-spacing:5px;
+}
+
+.tools{
+    font-size:25px;
+
+    transition: all 0.1s ease-in-out;
+
+    cursor:pointer;
+}
+
+.about-sub{
+    display:flex;
+    flex-direction:column;
+    align-content:center;
+    justify-content:center;
+}
+
+.tools:hover{
+    transform:scale(1.02);
+    color:red;
+}
+
+.about-container img:hover{
+    transform:scale(1.02);
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
 }
