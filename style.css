@@ -157,7 +157,7 @@
 
 .about-section h2{
     margin-top:0px;
-    padding-top:40px;
+    padding-top:100px;
 
     display:flex;
     align-content:center;
@@ -175,7 +175,7 @@
     align-content:center;
     justify-content:space-around;
 
-    padding-top:100px;
+    padding-top:20px;
 }
 
 .about-container img{
@@ -193,11 +193,13 @@
     gap:10px;
 
     word-spacing:5px;
+
+    color:rgb(80, 80, 80);
 }
 
 .tools{
     font-size:25px;
-
+    color:black;
     transition: all 0.1s ease-in-out;
 
     cursor:pointer;
@@ -219,4 +221,40 @@
     transform:scale(1.02);
     transition: all 0.3s ease-in-out;
     box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.expertise-section{
+    min-height:100vh;
+}
+
+.expertise-section h2{
+    margin-top:0px;
+    padding-top:100px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.expertise-section h3{
+    margin-top:0px;
+    padding-top:50px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
 }
