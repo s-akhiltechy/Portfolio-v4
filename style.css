@@ -1,4 +1,6 @@
-
+html {
+    scroll-behavior: smooth;
+}
 
 .header{
     display: flex;
@@ -231,7 +233,7 @@
 
 .expertise-section h2{
     margin-top:0px;
-    padding-top:100px;
+    padding-top:80px;
 
     display:flex;
     align-content:center;
@@ -257,4 +259,76 @@
 
     word-spacing:5px;
     letter-spacing:1px;
+}
+
+.exp-container p{
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-size:20px;
+    font-family:"Google Sans", serif;
+
+    font-weight:200;
+
+    word-spacing:10px;
+}
+
+.design-section{
+    min-height:100vh;
+    background-color:rgb(240, 240, 240);
+}
+
+.design-section h2{
+    margin-top:0px;
+    padding-top:80px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.design-image-container{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+}
+
+.design-image-container img{
+    width:23%;
+    height:auto;
+    object-fit: contain;
+
+    border-radius:20px;
+}
+
+
+.design-section h3{
+    margin-top:0px;
+    padding-top:40px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.design-desc p{
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family:  "Plus Jakarta Sans", sans-serif;
+    font-size:18px;
 }
