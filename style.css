@@ -312,6 +312,7 @@ html {
 .design-section h3{
     margin-top:0px;
     padding-top:40px;
+    padding-bottom:40px;
 
     display:flex;
     align-content:center;
@@ -326,9 +327,90 @@ html {
 
 .design-desc p{
     display:flex;
-    align-content:center;
+    text-align:center;
     justify-content:center;
 
     font-family:  "Plus Jakarta Sans", sans-serif;
-    font-size:18px;
+    font-size:15px;
+
+    padding-top:40px;
+}
+
+.last-p{
+    padding-bottom:80px;
+}
+
+.web h2{
+    margin-top:0px;
+    padding-top:80px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.web-cont-sub{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+}
+
+.web-cont-sub img{
+    width:40%;
+    border-radius:20px;
+}
+
+.web-cont-sub h3{
+    font-family:"Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    margin-top:0px;
+    font-size:25px;
+}
+
+.web-cont-sub{
+    padding:30px 0px;
+}
+
+.web-details{
+    display:flex;
+    flex-direction:column;
+    
+    align-content:center;
+    justify-content:center;
+}
+
+.web-details p{
+    font-family:"Google Sans", serif;
+    font-weight:100;
+    font-size:15px;
+
+    word-spacing:2px;
+}
+
+.web-button button{
+    margin:10px 30px;
+
+    padding:10px 30px;
+    border-radius:20px;
+
+    cursor:pointer;
+
+    color:white;
+    background-color:black;
+    border:0px;
+
+    font-family:"Plus Jakarta Sans", sans-serif;
+
+    font-size:12px;
+}
+
+.web-cont-sub{
+    margin:40px 0px;
 }
