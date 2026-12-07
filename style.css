@@ -138,14 +138,14 @@ html {
 .intro-sub h3{
     font-family: "Google Sans", serif;
     font-weight: 400;
-    font-size:35px;
+    font-size:32px;
 }
 
 .intro-sub p{
     font-family: "Google Sans";
     font-style:italic;
     font-weight:0;
-    font-size:18px;
+    font-size:16xpx;
     color:rgb(100, 100, 100);
     letter-spacing:0.5px;
 }
@@ -397,7 +397,7 @@ html {
 .web-button button{
     margin:10px 30px;
 
-    padding:10px 30px;
+    padding:12px 30px;
     border-radius:20px;
 
     cursor:pointer;
@@ -408,7 +408,14 @@ html {
 
     font-family:"Plus Jakarta Sans", sans-serif;
 
-    font-size:12px;
+    font-size:13px;
+}
+
+.web-button button:hover{
+    transform:scale(1.04);
+    transition:0.3s ease-in-out;
+
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .web-cont-sub{
