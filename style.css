@@ -414,3 +414,73 @@ html {
 .web-cont-sub{
     margin:40px 0px;
 }
+
+
+.contact{
+    background-color:rgb(240, 240, 240);
+}
+
+.contact h2{
+    margin-top:0px;
+    padding-top:80px;
+
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight:200;
+
+    word-spacing:5px;
+    letter-spacing:1px;
+}
+
+.contact-box img{
+    width:5%;
+}
+
+.contact-box{
+    display:flex;
+    align-content:center;
+    justify-content:center;
+
+    padding:20px 0px;
+
+    gap:30px;
+
+    padding-bottom:80px;
+}
+
+.contact-box p{
+    font-family:"Google Sans",serif;
+    font-size:20px;
+}
+
+.contact-box p:hover{
+    color:red;
+    transition: 0.3s ease;
+}
+
+.final-nav-link{
+    display:flex;
+    align-content:center;
+    justify-content:space-around;
+
+    padding:30px 150px;
+}
+
+.final-nav-link a{
+    text-decoration:none;
+    color:black;
+    font-family: "Plus Jakarta Sans", sans-serif;
+
+    font-size:15px;
+    font-weight:300;
+}
+
+.final-nav-link a:hover{
+    color:grey;
+    transition:0.3s ease;
+
+    text-decoration:underline;
+}
