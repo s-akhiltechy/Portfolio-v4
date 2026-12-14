@@ -27,6 +27,23 @@ This is the fourth version of my portfolio, I tried it to make it as clean and m
 - **Contact**
 ![Portfolio Preview](assets/preview/preview6.png)
 
+## How to Run
+
+- Download this repository.
+- Extract the downloaded files.
+- Open then folder.
+- Find the index.html file.
+- Open it in a web browser to view the website.
+
+
+## What I Learned
+
+- Arrange content and images properly and to use indexing to bring and arrange images and text back and front which I have done in the home page.
+- Create a unique design for each different sections.
+- New type of hover effects and transitions which I have not used much.
+- Organize project files and image assets in a specific way to maximum avoid the repetition of designs and to make it more visually appealing. 
+
+
 ## Author
 
 **Akhil**
